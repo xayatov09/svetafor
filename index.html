@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Svetafor Timer Bilan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+        .traffic-light {
+            width: 120px;
+            background-color: #000;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 0 10px #000;
+        }
+
+        .light {
+            width: 80px;
+            height: 80px;
+            margin: 15px auto;
+            border-radius: 50%;
+            background-color: #444;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .timer {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            display: none;
+        }
+
+        .red.on {
+            background-color: red;
+        }
+
+        .yellow.on {
+            background-color: yellow;
+        }
+
+        .green.on {
+            background-color: green;
+        }
+
+        .red .timer,
+        .yellow .timer,
+        .green .timer {
+            display: block;
+        }
+    </style>
+
+    <div class="traffic-light">
+        <div class="light red" id="red">
+            <span class="timer" id="red-timer"></span>
+        </div>
+        <div class="light yellow" id="yellow">
+            <span class="timer" id="yellow-timer"></span>
+        </div>
+        <div class="light green" id="green">
+            <span class="timer" id="green-timer"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
